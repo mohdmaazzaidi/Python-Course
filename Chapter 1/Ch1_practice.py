@@ -15,7 +15,7 @@
 # print(isPass) 
 
 
-# F-string -------------- This helps to write varables with in the Msg and avoid seprating string by coma.
+# F-string -------------- This helps to write varables with in the Msg and avoid seprating string by coma...
 # print(f"My name is {name} and my age is {age} and I have just completed {Course}")
 
 
